@@ -2,6 +2,20 @@
 
 Eine komplett eigenständige, **Zero-Dependency Single-File Loop-DAW** auf Basis der Web Audio API ([index.html](index.html)) — offline-fähig, direkt im Browser lauffähig ohne Build-Step oder externe CDN-Abhängigkeiten.
 
+## Screenshots
+
+### 1. Hauptansicht — Multi-Track-Arrangement, Loop-Pool, Mixer & Spur-FX
+![ACID//WEB 4.0 Studio — Hauptansicht mit Uplifting-Trance-Arrangement](screenshots/01-studio-timeline.png)
+
+### 2. Mr338 Loop-Maker — TB-303 Acid Bassline & TR-808 / TR-909 Drum-Synthesizer
+![Mr338 Loop-Maker — TR-808/909 & TB-303 Sequencer](screenshots/02-mr338-loop-maker.png)
+
+### 3. Studio Synth & FX Maker — 16-Step Lead / Arpeggiator
+![Studio Synth & FX Maker — Lead / Arpeggiator](screenshots/03-synth-lead-arp.png)
+
+### 4. Studio Synth & FX Maker — FX / Riser & Transition Generator
+![Studio Synth & FX Maker — FX / Riser Generator](screenshots/04-fx-riser-generator.png)
+
 ## Haupt-Features
 
 ### Arrangement, Mixing & DSP
